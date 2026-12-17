@@ -1,0 +1,344 @@
+[
+ {
+  "name": "00-landing",
+  "url": "/",
+  "width": 1280,
+  "height": 760
+ },
+ {
+  "name": "01-calendar-1-profile-habits",
+  "url": "/01-calendar/",
+  "wait": 3000,
+  "steps": [
+   {
+    "eval": "localStorage.clear(); location.reload()",
+    "wait": 3000
+   },
+   {
+    "eval": "const d=document.querySelector('input[type=date]'); const s=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set; s.call(d,'1994-07-25'); d.dispatchEvent(new Event('input',{bubbles:true})); d.dispatchEvent(new Event('change',{bubbles:true}));",
+    "wait": 800
+   },
+   {
+    "eval": "for (const t of ['Наука','Технологии','Кино']) [...document.querySelectorAll('button')].find(b=>b.textContent.trim().endsWith(t))?.click();",
+    "wait": 800
+   },
+   {
+    "eval": "for (const t of ['Прогулка 30 минут','Чтение 20 минут','Пить воду']) [...document.querySelectorAll('button')].find(b=>b.textContent.includes(t))?.click();",
+    "wait": 800
+   },
+   {
+    "eval": "[...document.querySelectorAll('#habits input[type=checkbox], #habits [role=checkbox], #habits button[aria-pressed]')].slice(0,2).forEach(c=>c.click());",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "01-calendar-2-fun-news",
+  "steps": [
+   {
+    "eval": "const B=t=>[...document.querySelectorAll('button')].find(b=>b.textContent.trim().startsWith(t)); B('Открыть гороскоп')?.click(); B('Вытянуть карту')?.click(); B('Бросить')?.click(); document.querySelector('#fun').scrollIntoView();",
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "name": "01-calendar-3-news-adapted",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('button')].filter(b=>b.textContent.trim()==='Не интересно')[0]?.click();",
+    "wait": 1500
+   },
+   {
+    "eval": "[...document.querySelectorAll('button')].filter(b=>b.textContent.trim()==='Интересно')[2]?.click();",
+    "wait": 1500
+   },
+   {
+    "eval": "document.querySelector('#news').scrollIntoView()",
+    "wait": 800
+   }
+  ]
+ },
+ {
+  "name": "01-calendar-4-adaptation",
+  "steps": [
+   {
+    "eval": "document.querySelector('#adapt').scrollIntoView()",
+    "wait": 800
+   }
+  ]
+ },
+ {
+  "name": "01-calendar-5-mobile",
+  "url": "/01-calendar/",
+  "width": 390,
+  "height": 844,
+  "wait": 3000
+ },
+ {
+  "name": "02-quiz-1-topics",
+  "url": "/02-quiz-factory/",
+  "wait": 6000
+ },
+ {
+  "name": "02-quiz-2-generated",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('aside li button')].find(b=>/Мстители/.test(b.textContent))?.click() ?? document.querySelectorAll('aside li button')[1]?.click()",
+    "wait": 9000
+   },
+   {
+    "eval": "for (let i=0;i<20;i++){ const b=[...document.querySelectorAll('button')].find(b=>/Создать 5/.test(b.textContent)); if(b){b.click();break;} await new Promise(r=>setTimeout(r,500)); } for (let i=0;i<60;i++){ if(/Готово:/.test(document.body.innerText)) break; await new Promise(r=>setTimeout(r,1000)); } document.querySelector('[aria-label=\"Этапы генерации\"]')?.closest('section,div')?.scrollIntoView({block:'start'})",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "02-quiz-3-editor",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('a,button')].find(e=>/Главное о теме/.test(e.textContent))?.click()",
+    "wait": 3000
+   }
+  ]
+ },
+ {
+  "name": "02-quiz-4-player",
+  "steps": [
+   {
+    "eval": "location.href = document.querySelector('a[href^=\"play.html#\"]').href",
+    "wait": 3000
+   },
+   {
+    "eval": "[...document.querySelectorAll('button')].find(b=>/Начать/.test(b.textContent))?.click()",
+    "wait": 3000
+   }
+  ]
+ },
+ {
+  "name": "02-quiz-5-answered",
+  "steps": [
+   {
+    "eval": "(document.querySelector('[aria-label=\"Варианты ответа\"] button')||document.querySelector('main button'))?.click()",
+    "wait": 500
+   },
+   {
+    "eval": "[...document.querySelectorAll('button')].find(b=>/Ответить/.test(b.textContent))?.click()",
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "name": "02-quiz-6-adaptation",
+  "url": "/02-quiz-factory/#/adapt",
+  "wait": 3000
+ },
+ {
+  "name": "02-quiz-7-mobile",
+  "url": "/02-quiz-factory/",
+  "width": 390,
+  "height": 844,
+  "wait": 5000
+ },
+ {
+  "name": "03-companion-1-chat",
+  "url": "/03-companion/",
+  "wait": 4000,
+  "steps": [
+   {
+    "eval": "const send=async t=>{const ta=document.querySelector('form textarea, form input[type=text]'); ta.value=t; ta.dispatchEvent(new Event('input',{bubbles:true})); document.querySelector('form button[type=submit]').click(); await new Promise(r=>setTimeout(r,3500));};await send('Привет! Меня зовут Аня, я работаю дизайнером и у меня есть собака Бублик'); await send('Завтра у меня собеседование, немного волнуюсь');",
+    "wait": 1000
+   },
+   {
+    "eval": "[...document.querySelectorAll('button')].find(b=>/\\+1 день/.test(b.textContent))?.click()",
+    "wait": 5000
+   },
+   {
+    "eval": "const send=async t=>{const ta=document.querySelector('form textarea, form input[type=text]'); ta.value=t; ta.dispatchEvent(new Event('input',{bubbles:true})); document.querySelector('form button[type=submit]').click(); await new Promise(r=>setTimeout(r,3500));};await send('Что ты обо мне помнишь?'); await send('Бумажные книги никому не нужны'); await send('Какой сейчас курс доллара?'); document.querySelector('[role=log]').scrollTop=1e6",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "03-companion-2-news",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('[role=tab]')].find(t=>/Новости/.test(t.textContent)).click()",
+    "wait": 3000
+   }
+  ]
+ },
+ {
+  "name": "03-companion-3-memory",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('[role=tab]')].find(t=>/Память/.test(t.textContent)).click()",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "03-companion-4-style",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('[role=tab]')].find(t=>/Стиль/.test(t.textContent)).click()",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "03-companion-5-life",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('[role=tab]')].find(t=>/Жизнь/.test(t.textContent)).click()",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "03-companion-6-mobile",
+  "url": "/03-companion/",
+  "width": 390,
+  "height": 844,
+  "wait": 4000,
+  "steps": [
+   {
+    "eval": "document.querySelector('[role=log]').scrollTop=1e6",
+    "wait": 800
+   }
+  ]
+ },
+ {
+  "name": "04-animals-1-result",
+  "url": "/04-animal-translator/",
+  "wait": 2500,
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('a,button')].find(e=>e.textContent.trim()==='медленное моргание')?.click()",
+    "wait": 2500
+   },
+   {
+    "eval": "[...document.querySelectorAll('h2,h3')].find(h=>/трактовка/.test(h.textContent))?.scrollIntoView()",
+    "wait": 800
+   }
+  ]
+ },
+ {
+  "name": "04-animals-2-sources",
+  "steps": [
+   {
+    "eval": "scrollBy(0, 800)",
+    "wait": 800
+   }
+  ]
+ },
+ {
+  "name": "04-animals-3-no-data",
+  "steps": [
+   {
+    "eval": "scrollTo(0,0); [...document.querySelectorAll('label')].find(l=>l.textContent.includes('Собака')).click(); await new Promise(r=>setTimeout(r,600)); const ta=document.querySelector('textarea'); ta.value='Собака мурлычет на диване'; ta.dispatchEvent(new Event('input',{bubbles:true})); await new Promise(r=>setTimeout(r,500)); [...document.querySelectorAll('button')].find(b=>b.textContent.includes('Расшифровать сигнал')).click();",
+    "wait": 2000
+   },
+   {
+    "eval": "[...document.querySelectorAll('h2,h3')].find(h=>/недостаточно/i.test(h.textContent))?.scrollIntoView()",
+    "wait": 800
+   }
+  ]
+ },
+ {
+  "name": "04-animals-4-adaptation",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('[role=tab]')].find(t=>/Адаптация/.test(t.textContent)).click()",
+    "wait": 2000
+   }
+  ]
+ },
+ {
+  "name": "04-animals-5-knowledge",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('[role=tab]')].find(t=>/База знаний/.test(t.textContent)).click()",
+    "wait": 2000
+   }
+  ]
+ },
+ {
+  "name": "04-animals-6-mobile",
+  "url": "/04-animal-translator/",
+  "width": 390,
+  "height": 844,
+  "wait": 2500
+ },
+ {
+  "name": "05-shop-1-scene",
+  "url": "/05-kiosk-to-chain/",
+  "wait": 3000,
+  "steps": [
+   {
+    "eval": "const B=(t,r=document)=>[...r.querySelectorAll('button')].find(b=>b.textContent.includes(t)); B('Заказать стартовый набор')?.click(); await new Promise(r=>setTimeout(r,600)); document.querySelectorAll('dialog[open] input[type=number]').forEach(i=>{i.value=25; i.dispatchEvent(new Event('input',{bubbles:true}));}); await new Promise(r=>setTimeout(r,300)); B('📝 Заказать')?.click(); await new Promise(r=>setTimeout(r,400)); [...document.querySelectorAll('[aria-pressed]')].find(b=>b.textContent.includes('20×')).click();",
+    "wait": 9000
+   }
+  ]
+ },
+ {
+  "name": "05-shop-2-after-week",
+  "steps": [
+   {
+    "eval": "const B=(t,r=document)=>[...r.querySelectorAll('button')].find(b=>b.textContent.includes(t)); [...document.querySelectorAll('[aria-pressed]')].find(b=>b.textContent.includes('Пауза')).click(); B('Правило').click(); await new Promise(r=>setTimeout(r,600)); B('Создать правило', document.querySelector('dialog[open]')).click(); await new Promise(r=>setTimeout(r,500)); B('Симулировать дни').click(); await new Promise(r=>setTimeout(r,500)); const d=document.querySelector('dialog[open]'); [...d.querySelectorAll('label,button')].find(e=>e.textContent.includes('7 дней')).click(); B('Запустить', d).click();",
+    "wait": 4000
+   }
+  ]
+ },
+ {
+  "name": "05-shop-3-operations",
+  "steps": [
+   {
+    "eval": "document.querySelector('dialog[open]') && [...document.querySelectorAll('dialog[open] button')].find(b=>b.textContent.includes('К операциям')).click(); await new Promise(r=>setTimeout(r,500)); (document.querySelector('[role=tabpanel]:not([hidden])')||document.querySelector('[role=tablist]'))?.scrollIntoView({block:'start'})",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "05-shop-4-reconcile",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('[role=tab], .tabs button')].find(t=>/Сверка/.test(t.textContent))?.click(); await new Promise(r=>setTimeout(r,500)); (document.querySelector('[role=tabpanel]:not([hidden])')||document.querySelector('[role=tablist]'))?.scrollIntoView({block:'start'})",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "05-shop-5-report",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('[role=tab], .tabs button')].find(t=>/Отчёт/.test(t.textContent))?.click(); await new Promise(r=>setTimeout(r,500)); (document.querySelector('[role=tabpanel]:not([hidden])')||document.querySelector('[role=tablist]'))?.scrollIntoView({block:'start'})",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "05-shop-6-adaptation",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('[role=tab], .tabs button')].find(t=>/Адаптация/.test(t.textContent))?.click(); await new Promise(r=>setTimeout(r,500)); (document.querySelector('[role=tabpanel]:not([hidden])')||document.querySelector('[role=tablist]'))?.scrollIntoView({block:'start'})",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "05-shop-7-automation",
+  "steps": [
+   {
+    "eval": "[...document.querySelectorAll('[role=tab], .tabs button')].find(t=>/Автоматизация/.test(t.textContent))?.click(); await new Promise(r=>setTimeout(r,500)); (document.querySelector('[role=tabpanel]:not([hidden])')||document.querySelector('[role=tablist]'))?.scrollIntoView({block:'start'})",
+    "wait": 1500
+   }
+  ]
+ },
+ {
+  "name": "05-shop-8-mobile",
+  "url": "/05-kiosk-to-chain/",
+  "width": 390,
+  "height": 844,
+  "wait": 3000
+ }
+]

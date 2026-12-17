@@ -1,0 +1,668 @@
+{
+  "checkedAt": "2026-12-17T12:10:48.135Z",
+  "total": 55,
+  "ok": 55,
+  "failed": 0,
+  "results": [
+    {
+      "id": "humphrey2020",
+      "doi": "10.1038/s41598-020-73426-0",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "The role of cat eye narrowing movements in cat–human communication",
+        "year": 2020,
+        "firstAuthor": "Humphrey, Tasmin",
+        "journal": "Scientific Reports"
+      }
+    },
+    {
+      "id": "cafazzo2009",
+      "doi": "10.1016/j.beproc.2008.09.008",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "The social function of tail up in the domestic cat (Felis silvestris catus)",
+        "year": 2009,
+        "firstAuthor": "Cafazzo, S.",
+        "journal": "Behavioural Processes"
+      }
+    },
+    {
+      "id": "nicastro2004",
+      "doi": "10.1037/0735-7036.118.3.287",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Perceptual and Acoustic Evidence for Species-Level Differences in Meow Vocalizations by Domestic Cats (Felis catus} and African Wild Cats (Felis silvestris lybica).",
+        "year": 2004,
+        "firstAuthor": "Nicastro, Nicholas",
+        "journal": "Journal of Comparative Psychology"
+      }
+    },
+    {
+      "id": "nicastro_owren2003",
+      "doi": "10.1037/0735-7036.117.1.44",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Classification of domestic cat (Felis catus) vocalizations by naive and experienced human listeners.",
+        "year": 2003,
+        "firstAuthor": "Nicastro, Nicholas",
+        "journal": "Journal of Comparative Psychology"
+      }
+    },
+    {
+      "id": "mccomb2009",
+      "doi": "10.1016/j.cub.2009.05.033",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "The cry embedded within the purr",
+        "year": 2009,
+        "firstAuthor": "McComb, Karen",
+        "journal": "Current Biology"
+      }
+    },
+    {
+      "id": "tavernier2020",
+      "doi": "10.4142/jvs.2020.21.e18",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Feline vocal communication",
+        "year": 2020,
+        "firstAuthor": "Tavernier, Chloé",
+        "journal": "Journal of Veterinary Science"
+      }
+    },
+    {
+      "id": "bennett2017",
+      "doi": "10.1016/j.beproc.2017.03.011",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Facial correlates of emotional behaviour in the domestic cat (Felis catus)",
+        "year": 2017,
+        "firstAuthor": "Bennett, Valerie",
+        "journal": "Behavioural Processes"
+      }
+    },
+    {
+      "id": "evangelista2019",
+      "doi": "10.1038/s41598-019-55693-8",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Facial expressions of pain in cats: the development and validation of a Feline Grimace Scale",
+        "year": 2019,
+        "firstAuthor": "Evangelista, Marina C.",
+        "journal": "Scientific Reports"
+      }
+    },
+    {
+      "id": "finka2019",
+      "doi": "10.1038/s41598-019-46330-5",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Geometric morphometrics for the study of facial expressions in non-human animals, using the domestic cat as an exemplar",
+        "year": 2019,
+        "firstAuthor": "Finka, Lauren R.",
+        "journal": "Scientific Reports"
+      }
+    },
+    {
+      "id": "ellis2015",
+      "doi": "10.1016/j.applanim.2014.11.002",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "The influence of body region, handler familiarity and order of region handled on the domestic cat's response to being stroked",
+        "year": 2015,
+        "firstAuthor": "Ellis, Sarah Lesley Helen",
+        "journal": "Applied Animal Behaviour Science"
+      }
+    },
+    {
+      "id": "saito2013",
+      "doi": "10.1007/s10071-013-0620-4",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Vocal recognition of owners by domestic cats (Felis catus)",
+        "year": 2013,
+        "firstAuthor": "Saito, Atsuko",
+        "journal": "Animal Cognition"
+      }
+    },
+    {
+      "id": "dawson2019",
+      "doi": "10.7120/09627286.28.4.519",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Humans can identify cats’ affective states from subtle facial expressions",
+        "year": 2019,
+        "firstAuthor": "Dawson, LC",
+        "journal": "Animal Welfare"
+      }
+    },
+    {
+      "id": "quaranta2007",
+      "doi": "10.1016/j.cub.2007.02.008",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Asymmetric tail-wagging responses by dogs to different emotive stimuli",
+        "year": 2007,
+        "firstAuthor": "Quaranta, A.",
+        "journal": "Current Biology"
+      }
+    },
+    {
+      "id": "siniscalchi2013",
+      "doi": "10.1016/j.cub.2013.09.027",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Seeing Left- or Right-Asymmetric Tail Wagging Produces Different Emotional Responses in Dogs",
+        "year": 2013,
+        "firstAuthor": "Siniscalchi, Marcello",
+        "journal": "Current Biology"
+      }
+    },
+    {
+      "id": "artelle2011",
+      "doi": "10.1080/13576500903386700",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Behavioural responses of dogs to asymmetrical tail wagging of a robotic dog replica",
+        "year": 2011,
+        "firstAuthor": "Artelle, K. A.",
+        "journal": "Laterality: Asymmetries of Body, Brain and Cognition"
+      }
+    },
+    {
+      "id": "bekoff1995",
+      "doi": "10.1163/156853995x00649",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Play Signals as Punctuation: the Structure of Social Play in Canids",
+        "year": 1995,
+        "firstAuthor": "Bekoff, Marc",
+        "journal": "Behaviour"
+      }
+    },
+    {
+      "id": "byosiere2016",
+      "doi": "10.1016/j.beproc.2016.02.007",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Investigating the function of play bows in adult pet dogs (Canis lupus familiaris)",
+        "year": 2016,
+        "firstAuthor": "Byosiere, Sarah-Elizabeth",
+        "journal": "Behavioural Processes"
+      }
+    },
+    {
+      "id": "rooney2001",
+      "doi": "10.1006/anbe.2000.1661",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Do dogs respond to play signals given by humans?",
+        "year": 2001,
+        "firstAuthor": "Rooney, Nicola J.",
+        "journal": "Animal Behaviour"
+      }
+    },
+    {
+      "id": "farago2010",
+      "doi": "10.1016/j.anbehav.2010.01.005",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "‘The bone is mine’: affective and referential aspects of dog growls",
+        "year": 2010,
+        "firstAuthor": "Faragó, Tamás",
+        "journal": "Animal Behaviour"
+      }
+    },
+    {
+      "id": "pongracz2005",
+      "doi": "10.1037/0735-7036.119.2.136",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Human Listeners Are Able to Classify Dog (Canis familiaris) Barks Recorded in Different Situations.",
+        "year": 2005,
+        "firstAuthor": "Pongrácz, Péter",
+        "journal": "Journal of Comparative Psychology"
+      }
+    },
+    {
+      "id": "yin2004",
+      "doi": "10.1016/j.anbehav.2003.07.016",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Barking in domestic dogs: context specificity and individual identification",
+        "year": 2004,
+        "firstAuthor": "Yin, Sophia",
+        "journal": "Animal Behaviour"
+      }
+    },
+    {
+      "id": "beerda1998",
+      "doi": "10.1016/s0168-1591(97)00145-7",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Behavioural, saliva cortisol and heart rate responses to different types of stimuli in dogs",
+        "year": 1998,
+        "firstAuthor": "Beerda, Bonne",
+        "journal": "Applied Animal Behaviour Science"
+      }
+    },
+    {
+      "id": "firnkes2017",
+      "doi": "10.1016/j.jveb.2016.12.012",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Appeasement signals used by dogs during dog–human communication",
+        "year": 2017,
+        "firstAuthor": "Firnkes, Angelika",
+        "journal": "Journal of Veterinary Behavior"
+      }
+    },
+    {
+      "id": "mariti2017",
+      "doi": "10.1016/j.jveb.2016.12.009",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Analysis of the intraspecific visual communication in the domestic dog (Canis familiaris): A pilot study on the case of calming signals",
+        "year": 2017,
+        "firstAuthor": "Mariti, Chiara",
+        "journal": "Journal of Veterinary Behavior"
+      }
+    },
+    {
+      "id": "kaminski2017",
+      "doi": "10.1038/s41598-017-12781-x",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Human attention affects facial expressions in domestic dogs",
+        "year": 2017,
+        "firstAuthor": "Kaminski, Juliane",
+        "journal": "Scientific Reports"
+      }
+    },
+    {
+      "id": "horowitz2009",
+      "doi": "10.1016/j.beproc.2009.03.014",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Disambiguating the “guilty look”: Salient prompts to a familiar dog behaviour",
+        "year": 2009,
+        "firstAuthor": "Horowitz, Alexandra",
+        "journal": "Behavioural Processes"
+      }
+    },
+    {
+      "id": "lund1999",
+      "doi": "10.1016/s0168-1591(99)00011-8",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Behaviour patterns and time course of activity in dogs with separation problems",
+        "year": 1999,
+        "firstAuthor": "Lund, Jørgen Damkjer",
+        "journal": "Applied Animal Behaviour Science"
+      }
+    },
+    {
+      "id": "owczarczak2018",
+      "doi": "10.1038/s41598-018-25671-7",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Online videos indicate human and dog behaviour preceding dog bites and the context in which bites occur",
+        "year": 2018,
+        "firstAuthor": "Owczarczak-Garstecka, Sara C.",
+        "journal": "Scientific Reports"
+      }
+    },
+    {
+      "id": "wathan_mccomb2014",
+      "doi": "10.1016/j.cub.2014.06.023",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "The eyes and ears are visual indicators of attention in domestic horses",
+        "year": 2014,
+        "firstAuthor": "Wathan, Jennifer",
+        "journal": "Current Biology"
+      }
+    },
+    {
+      "id": "wathan2015",
+      "doi": "10.1371/journal.pone.0131738",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "EquiFACS: The Equine Facial Action Coding System",
+        "year": 2015,
+        "firstAuthor": "Wathan, Jen",
+        "journal": "PLOS ONE"
+      }
+    },
+    {
+      "id": "briefer2015",
+      "doi": "10.1038/srep09989",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Segregation of information about emotional arousal and valence in horse whinnies",
+        "year": 2015,
+        "firstAuthor": "Briefer, Elodie F.",
+        "journal": "Scientific Reports"
+      }
+    },
+    {
+      "id": "dallacosta2014",
+      "doi": "10.1371/journal.pone.0092281",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Development of the Horse Grimace Scale (HGS) as a Pain Assessment Tool in Horses Undergoing Routine Castration",
+        "year": 2014,
+        "firstAuthor": "Dalla Costa, Emanuela",
+        "journal": "PLoS ONE"
+      }
+    },
+    {
+      "id": "gleerup2015",
+      "doi": "10.1111/vaa.12212",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "An equine pain face",
+        "year": 2015,
+        "firstAuthor": "Gleerup, Karina B",
+        "journal": "Veterinary Anaesthesia and Analgesia"
+      }
+    },
+    {
+      "id": "smith2016",
+      "doi": "10.1098/rsbl.2015.0907",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Functionally relevant responses to human facial expressions of emotion in the domestic horse ( Equus caballus )",
+        "year": 2016,
+        "firstAuthor": "Smith, Amy Victoria",
+        "journal": "Biology Letters"
+      }
+    },
+    {
+      "id": "stomp2018",
+      "doi": "10.1371/journal.pone.0197898",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "An unexpected acoustic indicator of positive emotions in horses",
+        "year": 2018,
+        "firstAuthor": "Stomp, Mathilde",
+        "journal": "PLOS ONE"
+      }
+    },
+    {
+      "id": "fureix2012",
+      "doi": "10.1371/journal.pone.0039280",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Towards an Ethological Animal Model of Depression? A Study on Horses",
+        "year": 2012,
+        "firstAuthor": "Fureix, Carole",
+        "journal": "PLoS ONE"
+      }
+    },
+    {
+      "id": "mcdonnell1995",
+      "doi": "10.1016/0168-1591(94)00550-x",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Agonistic ethogram of the equid bachelor band",
+        "year": 1995,
+        "firstAuthor": "McDonnell, S.M.",
+        "journal": "Applied Animal Behaviour Science"
+      }
+    },
+    {
+      "id": "lansade2018",
+      "doi": "10.1038/s41598-018-32993-z",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Facial expression and oxytocin as possible markers of positive emotions in horses",
+        "year": 2018,
+        "firstAuthor": "Lansade, Léa",
+        "journal": "Scientific Reports"
+      }
+    },
+    {
+      "id": "merkies2019",
+      "doi": "10.3390/ani9080562",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Eye Blink Rates and Eyelid Twitches as a Non-Invasive Measure of Stress in the Domestic Horse",
+        "year": 2019,
+        "firstAuthor": "Merkies, Katrina",
+        "journal": "Animals"
+      }
+    },
+    {
+      "id": "proops2009",
+      "doi": "10.1073/pnas.0809127105",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Cross-modal individual recognition in domestic horses ( Equus caballus )",
+        "year": 2009,
+        "firstAuthor": "Proops, Leanne",
+        "journal": "Proceedings of the National Academy of Sciences"
+      }
+    },
+    {
+      "id": "evans1993a",
+      "doi": "10.1006/anbe.1993.1158",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "On the meaning of alarm calls: functional reference in an avian vocal system",
+        "year": 1993,
+        "firstAuthor": "Evans, Christopher S.",
+        "journal": "Animal Behaviour"
+      }
+    },
+    {
+      "id": "evans1993b",
+      "doi": "10.1006/anbe.1993.1156",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Effects of apparent size and speed on the response of chickens, Gallus gallus, to computer-generated simulations of aerial predators",
+        "year": 1993,
+        "firstAuthor": "Evans, C.S.",
+        "journal": "Animal Behaviour"
+      }
+    },
+    {
+      "id": "evans1999",
+      "doi": "10.1006/anbe.1999.1143",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Chicken food calls are functionally referential",
+        "year": 1999,
+        "firstAuthor": "Evans, Christopher S.",
+        "journal": "Animal Behaviour"
+      }
+    },
+    {
+      "id": "marler1986a",
+      "doi": "10.1016/0003-3472(86)90022-9",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Vocal communication in the domestic chicken: I. Does a sender communicate information about the quality of a food referent to a receiver?",
+        "year": 1986,
+        "firstAuthor": "Marler, Peter",
+        "journal": "Animal Behaviour"
+      }
+    },
+    {
+      "id": "marler1986b",
+      "doi": "10.1016/0003-3472(86)90023-0",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Vocal communication in the domestic chicken: II. Is a sender sensitive to the presence and nature of a receiver?",
+        "year": 1986,
+        "firstAuthor": "Marler, Peter",
+        "journal": "Animal Behaviour"
+      }
+    },
+    {
+      "id": "gyger1987",
+      "doi": "10.1163/156853986x00027",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Semantics of an Avian Alarm Call System: the Male Domestic Fowl, Gallus Domesticus",
+        "year": 1987,
+        "firstAuthor": "Marler, Peter",
+        "journal": "Behaviour"
+      }
+    },
+    {
+      "id": "karakashian1988",
+      "doi": "10.1037/0735-7036.102.2.129",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Audience effects on alarm calling in chickens (Gallus gallus).",
+        "year": 1988,
+        "firstAuthor": "Karakashian, Stephen J.",
+        "journal": "Journal of Comparative Psychology"
+      }
+    },
+    {
+      "id": "wilson2008",
+      "doi": "10.1016/j.anbehav.2008.08.021",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Mating success increases alarm-calling effort in male fowl, Gallus gallus",
+        "year": 2008,
+        "firstAuthor": "Wilson, David R.",
+        "journal": "Animal Behaviour"
+      }
+    },
+    {
+      "id": "zimmerman2000",
+      "doi": "10.1016/s0168-1591(00)00136-2",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "The vocal expression of feeding motivation and frustration in the domestic laying hen, Gallus gallus domesticus",
+        "year": 2000,
+        "firstAuthor": "Zimmerman, Patrick H",
+        "journal": "Applied Animal Behaviour Science"
+      }
+    },
+    {
+      "id": "zimmerman1998",
+      "doi": "10.1016/s0376-6357(98)00035-7",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "The effect of frustrative nonreward on vocalisations and behaviour in the laying hen, Gallus gallus domesticus",
+        "year": 1998,
+        "firstAuthor": "Zimmerman, P.H",
+        "journal": "Behavioural Processes"
+      }
+    },
+    {
+      "id": "mcgrath2017",
+      "doi": "10.1016/j.anbehav.2017.05.025",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Hens vary their vocal repertoire and structure when anticipating different types of reward",
+        "year": 2017,
+        "firstAuthor": "McGrath, Nicky",
+        "journal": "Animal Behaviour"
+      }
+    },
+    {
+      "id": "edgar2011",
+      "doi": "10.1098/rspb.2010.2701",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Avian maternal response to chick distress",
+        "year": 2011,
+        "firstAuthor": "Edgar, J. L.",
+        "journal": "Proceedings of the Royal Society B: Biological Sciences"
+      }
+    },
+    {
+      "id": "collias1987",
+      "doi": "10.2307/1368641",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "The Vocal Repertoire of the Red Junglefowl: A Spectrographic Classification and the Code of Communication",
+        "year": 1987,
+        "firstAuthor": "Collias, Nicholas E.",
+        "journal": "The Condor"
+      }
+    },
+    {
+      "id": "duncan1972",
+      "doi": "10.1016/s0003-3472(72)80007-1",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Thwarting of feeding behaviour in the domestic fowl",
+        "year": 1972,
+        "firstAuthor": "Duncan, I.J.H.",
+        "journal": "Animal Behaviour"
+      }
+    },
+    {
+      "id": "olsson2005",
+      "doi": "10.1016/j.applanim.2004.11.018",
+      "ok": true,
+      "issues": [],
+      "crossref": {
+        "title": "Why in earth? Dustbathing behaviour in jungle and domestic fowl reviewed from a Tinbergian and animal welfare perspective",
+        "year": 2005,
+        "firstAuthor": "Olsson, I. Anna S.",
+        "journal": "Applied Animal Behaviour Science"
+      }
+    }
+  ]
+}

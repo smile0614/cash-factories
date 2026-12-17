@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>От ларька до торговой сети — бизнес-игра</title>
+<meta name="description" content="Игра про магазин: товары, покупатели, поставки, учёт операций, автоматизация и рост от ларька до сети.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏪</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к игре</a>
+
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">🏪</span>
+    <div class="brand-t">
+      <h1>От ларька до сети</h1>
+      <span class="stage-badge" id="stageBadge">Ларёк</span>
+    </div>
+  </div>
+  <div class="clock" id="clock" title="Игровое время. Магазины работают с 8:00 до 22:00, ночью время идёт быстрее">
+    <span class="clock-day" id="clockDay">День 1 · Пн</span>
+    <span class="clock-time" id="clockTime">08:00</span>
+  </div>
+  <div class="speed" role="group" aria-label="Скорость игрового времени">
+    <button type="button" data-speed="0" aria-pressed="true" title="Пауза (пробел)">⏸<span class="sr"> Пауза</span></button>
+    <button type="button" data-speed="1" aria-pressed="false" title="Обычная скорость: 4 игровые минуты в секунду">▶ 1×</button>
+    <button type="button" data-speed="2" aria-pressed="false" title="Быстро: 20 минут в секунду">⏩ 5×</button>
+    <button type="button" data-speed="3" aria-pressed="false" title="Очень быстро: 80 минут в секунду">⏭ 20×</button>
+  </div>
+  <div class="top-actions">
+    <button type="button" class="btn btn-hot" data-action="simulate" aria-label="Симулировать дни">⚡ <span class="lbl-long">Симулировать дни</span><span class="lbl-short" aria-hidden="true">Дни</span></button>
+    <button type="button" class="btn btn-ghost" data-action="newgame" title="Начать заново" aria-label="Новая игра">↺ <span class="lbl-long">Новая игра</span></button>
+  </div>
+</header>
+
+<div class="banner" id="banner" hidden role="alert"></div>
+
+<nav class="shop-tabs" id="shopTabs" aria-label="Магазины сети" hidden></nav>
+
+<section class="kpis" id="kpis" aria-label="Ключевые показатели"></section>
+
+<main id="main" class="layout">
+  <section class="scene-card card" aria-labelledby="sceneTitle">
+    <h2 id="sceneTitle" class="sr">Ваш магазин</h2>
+    <div class="scene" id="scene"></div>
+    <div class="scene-bar" id="sceneBar"></div>
+    <div class="under-scene">
+      <section class="transit" aria-labelledby="transitTitle">
+        <h3 id="transitTitle">🚚 В пути</h3>
+        <div id="transit"></div>
+      </section>
+      <section class="feed-wrap" aria-labelledby="feedTitle">
+        <h3 id="feedTitle">🔔 События</h3>
+        <ol class="feed" id="feed" aria-live="polite" aria-relevant="additions"></ol>
+      </section>
+    </div>
+  </section>
+
+  <aside class="side">
+    <section class="card actions" aria-labelledby="actTitle">
+      <h2 id="actTitle">Действия</h2>
+      <div class="action-grid" id="actions"></div>
+    </section>
+    <section class="card stage-card" id="stageCard" aria-labelledby="stageTitle"></section>
+    <section class="card quests" aria-labelledby="questTitle">
+      <h2 id="questTitle">📋 Задания <span class="muted" id="questCount"></span></h2>
+      <ol class="quest-list" id="quests"></ol>
+    </section>
+  </aside>
+</main>
+
+<section class="tabs-wrap card" aria-label="Учёт и управление">
+  <div class="tabs" role="tablist" id="tabs">
+    <button role="tab" id="tab-products" aria-controls="panel-products" aria-selected="true" data-tab="products">🧺 Товары</button>
+    <button role="tab" id="tab-ops" aria-controls="panel-ops" aria-selected="false" tabindex="-1" data-tab="ops">📒 Операции</button>
+    <button role="tab" id="tab-rules" aria-controls="panel-rules" aria-selected="false" tabindex="-1" data-tab="rules">🤖 Автоматизация</button>
+    <button role="tab" id="tab-report" aria-controls="panel-report" aria-selected="false" tabindex="-1" data-tab="report">📊 Отчёт</button>
+    <button role="tab" id="tab-recon" aria-controls="panel-recon" aria-selected="false" tabindex="-1" data-tab="recon">✅ Сверка</button>
+    <button role="tab" id="tab-adapt" aria-controls="panel-adapt" aria-selected="false" tabindex="-1" data-tab="adapt">🧠 Адаптация</button>
+    <button role="tab" id="tab-chain" aria-controls="panel-chain" aria-selected="false" tabindex="-1" data-tab="chain">🏙️ Сеть</button>
+  </div>
+  <div role="tabpanel" id="panel-products" aria-labelledby="tab-products" class="panel"></div>
+  <div role="tabpanel" id="panel-ops" aria-labelledby="tab-ops" class="panel" hidden></div>
+  <div role="tabpanel" id="panel-rules" aria-labelledby="tab-rules" class="panel" hidden></div>
+  <div role="tabpanel" id="panel-report" aria-labelledby="tab-report" class="panel" hidden></div>
+  <div role="tabpanel" id="panel-recon" aria-labelledby="tab-recon" class="panel" hidden></div>
+  <div role="tabpanel" id="panel-adapt" aria-labelledby="tab-adapt" class="panel" hidden></div>
+  <div role="tabpanel" id="panel-chain" aria-labelledby="tab-chain" class="panel" hidden></div>
+</section>
+
+<footer class="foot">
+  Прогресс сохраняется в этом браузере (IndexedDB) автоматически. Учёт ведётся в целых рублях; каждая операция хранит состояние «до/после».
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <form method="dialog" class="dlg-inner" id="dlgForm" novalidate>
+    <header class="dlg-head"><h2 id="dlgTitle"></h2><button type="button" class="x" data-close aria-label="Закрыть">✕</button></header>
+    <div class="dlg-body" id="dlgBody"></div>
+    <footer class="dlg-foot" id="dlgFoot"></footer>
+  </form>
+</dialog>
+
+<div class="sim-overlay" id="simOverlay" hidden role="dialog" aria-modal="true" aria-labelledby="simTitle">
+  <div class="sim-box card">
+    <h2 id="simTitle">⚡ Симуляция</h2>
+    <p id="simText">Готовлюсь…</p>
+    <div class="progress big" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="simBar"><span></span></div>
+    <p class="muted" id="simSub"></p>
+    <button type="button" class="btn" id="simCancel">Остановить</button>
+  </div>
+</div>
+
+<div class="toasts" id="toasts" aria-live="assertive"></div>
+<div class="loading" id="loading"><div class="spinner" aria-hidden="true">🏪</div><p>Открываем ларёк…</p></div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

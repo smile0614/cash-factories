@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Варя · Живой собеседник</title>
+  <meta name="description" content="Варя — реставратор старых книг из Петербурга. Характер, настроение, друзья, память и настоящие новости города.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f3e0b5'/%3E%3Ccircle cx='32' cy='12' r='9' fill='%238a4126'/%3E%3Cellipse cx='32' cy='36' rx='17' ry='20' fill='%23f3d2b8'/%3E%3Ccircle cx='25' cy='36' r='5' fill='none' stroke='%23333' stroke-width='2'/%3E%3Ccircle cx='39' cy='36' r='5' fill='none' stroke='%23333' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#composer-input">Перейти к полю сообщения</a>
+  <div class="app" id="app" data-view="chat" data-tab="life">
+    <header class="topbar">
+      <a class="home-link" href="/" title="Все прототипы">← прототипы</a>
+      <button class="who" type="button" id="who-btn" aria-label="Открыть карточку Вари">
+        <span class="mini-portrait" id="mini-portrait" aria-hidden="true"></span>
+        <span class="who-text">
+          <strong>Варя</strong>
+          <span class="who-status" id="top-status">загружаю…</span>
+        </span>
+      </button>
+      <span class="engine-badge" id="engine-badge" title="Какой движок формирует ответы">движок: …</span>
+    </header>
+
+    <!-- Карточка персонажа: портрет, настроение, время -->
+    <section class="panel panel-persona" id="view-persona" aria-labelledby="persona-title">
+      <div class="persona-card">
+        <div class="portrait" id="portrait" aria-live="polite"></div>
+        <h1 id="persona-title">Варя Лебедева</h1>
+        <p class="persona-sub">31 год · реставратор книг · Петербург, Петроградская сторона</p>
+        <p class="activity"><span class="pulse" aria-hidden="true"></span><span id="activity">…</span></p>
+        <p class="world-clock" id="world-clock"></p>
+      </div>
+
+      <div class="card mood-card">
+        <div class="card-head">
+          <h2>Настроение</h2>
+          <span class="mood-chip" id="mood-chip">…</span>
+        </div>
+        <div class="mood-body">
+          <div id="mood-map" class="mood-map-wrap"></div>
+          <div class="mood-why">
+            <p class="mood-axes" id="mood-axes"></p>
+            <p class="mood-cause" id="mood-cause"></p>
+            <p class="hint">Настроение сдвигают разговор, события её жизни и новости; со временем оно возвращается к базовой линии характера (пунктирный кружок).</p>
+          </div>
+        </div>
+        <details class="mood-log-wrap">
+          <summary>Журнал: что меняло настроение</summary>
+          <ol class="mood-log" id="mood-log"></ol>
+        </details>
+      </div>
+
+      <div class="card time-card">
+        <h2>Жизнь между разговорами</h2>
+        <p class="hint">Истории Вари идут по реальным часам. Чтобы не ждать, можно промотать время — затем она сама расскажет, что случилось.</p>
+        <div class="btn-row" role="group" aria-label="Промотать время">
+          <button type="button" class="btn btn-ghost" data-advance="3">+3 часа</button>
+          <button type="button" class="btn btn-ghost" data-advance="24">+1 день</button>
+          <button type="button" class="btn btn-ghost" data-advance="72">+3 дня</button>
+        </div>
+      </div>
+
+      <div class="card core-card">
+        <h2>Неизменное ядро</h2>
+        <ul class="tag-list" id="core-traits"></ul>
+        <details>
+          <summary>Биография, привычки, ценности</summary>
+          <div id="bio" class="bio"></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Чат -->
+    <main class="panel panel-chat" id="view-chat" aria-labelledby="chat-title">
+      <h2 class="sr-only" id="chat-title">Переписка с Варей</h2>
+      <div class="log" id="log" role="log" aria-live="off" aria-label="Переписка" tabindex="0">
+        <div class="log-empty" id="log-empty">
+          <p>Загружаю переписку…</p>
+        </div>
+      </div>
+      <div class="typing" id="typing" hidden>
+        <span class="mini-portrait sm" id="typing-portrait" aria-hidden="true"></span>
+        <span>Варя печатает</span><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+      <details class="suggest" id="suggest">
+        <summary>Подсказки: что проверить</summary>
+        <div class="chips" id="chips"></div>
+      </details>
+      <form class="composer" id="composer" autocomplete="off">
+        <label for="composer-input" class="sr-only">Сообщение Варе</label>
+        <textarea id="composer-input" rows="1" maxlength="2000" placeholder="Напишите Варе…" enterkeyhint="send"></textarea>
+        <button class="btn btn-send" type="submit" id="send-btn" aria-label="Отправить">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 11.5 20.5 3.5 14 21l-2.6-7.2L3 11.5Z" fill="currentColor"/></svg>
+        </button>
+      </form>
+    </main>
+
+    <!-- Боковая панель -->
+    <div class="tabs" role="tablist" aria-label="Разделы" id="tabs">
+      <button role="tab" type="button" id="tab-persona" data-tab="persona" aria-controls="view-persona">Варя</button>
+      <button role="tab" type="button" id="tab-life" data-tab="life" aria-controls="view-life">Жизнь</button>
+      <button role="tab" type="button" id="tab-news" data-tab="news" aria-controls="view-news">Новости</button>
+      <button role="tab" type="button" id="tab-memory" data-tab="memory" aria-controls="view-memory">Память</button>
+      <button role="tab" type="button" id="tab-adapt" data-tab="adapt" aria-controls="view-adapt">Стиль</button>
+    </div>
+
+    <section class="panel panel-side" id="view-life" role="tabpanel" aria-labelledby="tab-life">
+      <div class="side-head">
+        <h2>Её жизнь</h2>
+        <span class="fiction-tag">✎ вымышленные истории</span>
+      </div>
+      <p class="hint">Друзья и сюжетные линии придуманы. Каждая история — цепочка этапов, которые наступают с течением времени и не противоречат уже рассказанному.</p>
+      <h3>Друзья</h3>
+      <div class="friends" id="friends"></div>
+      <h3>Сюжетные линии</h3>
+      <div class="arcs" id="arcs"></div>
+      <h3>Лента событий</h3>
+      <ol class="events" id="events"></ol>
+      <details>
+        <summary>Проверка согласованности</summary>
+        <p class="hint">Когда история меняет уже известный факт, это записывается вместе с объяснением; этапы, условия которых не выполнены, ждут.</p>
+        <ol class="consistency" id="consistency"></ol>
+      </details>
+    </section>
+
+    <section class="panel panel-side" id="view-news" role="tabpanel" aria-labelledby="tab-news">
+      <div class="side-head">
+        <h2>Новости</h2>
+        <button type="button" class="btn btn-ghost btn-sm" id="news-refresh">Обновить</button>
+      </div>
+      <p class="hint">Настоящие новости из RSS: «Фонтанка» (Петербург), запасные — Би-би-си и ТАСС (страна). Варя обсуждает их только по заголовку и описанию.</p>
+      <div id="news-status" class="news-status"></div>
+      <div id="news-list" class="news-list" aria-busy="false"></div>
+    </section>
+
+    <section class="panel panel-side" id="view-memory" role="tabpanel" aria-labelledby="tab-memory">
+      <div class="side-head"><h2>Память</h2></div>
+      <h3>О вас <span class="count" id="mem-count"></span></h3>
+      <p class="hint">Что Варя запомнила из разговора. Лишнее можно удалить — она перестанет это использовать.</p>
+      <ul class="mem-list" id="mem-user"></ul>
+      <h3>О друзьях <span class="fiction-tag sm">✎ из историй</span></h3>
+      <div id="mem-friends" class="mem-friends"></div>
+      <h3>О себе</h3>
+      <ul class="mem-list locked" id="mem-self"></ul>
+    </section>
+
+    <section class="panel panel-side" id="view-adapt" role="tabpanel" aria-labelledby="tab-adapt">
+      <div class="side-head"><h2>Стиль и адаптация</h2></div>
+      <p class="hint">Параметры меняются от 👍/👎 под сообщениями, просьб в чате («короче», «подробнее», «меньше вопросов», «без смайликов», «на вы») и от того, как вы отвечаете. Всё — в заданных пределах.</p>
+      <h3>Стиль общения</h3>
+      <div class="params" id="params"></div>
+      <p class="legend"><span class="lg lg-range"></span>допустимый диапазон <span class="lg lg-def"></span>по умолчанию <span class="lg lg-cur"></span>сейчас <span class="lg lg-eff"></span>с учётом настроения</p>
+      <h3>Важность тем</h3>
+      <div class="params" id="topics"></div>
+      <h3>Сигналы</h3>
+      <dl class="signals" id="signals"></dl>
+      <h3>Что изменилось и почему</h3>
+      <ol class="adapt-log" id="adapt-log"></ol>
+      <h3>Не меняется никогда</h3>
+      <ul class="locked-list" id="locked"></ul>
+      <h3>Управление</h3>
+      <div class="btn-col">
+        <button type="button" class="btn" id="reset-adapt">Сбросить адаптацию к начальным параметрам</button>
+        <label class="toggle"><input type="checkbox" id="fail-next"> Имитировать сбой следующего ответа (проверка сохранности переписки)</label>
+        <button type="button" class="btn btn-danger" id="reset-all">Начать с чистого листа (переписка, память, мир)</button>
+      </div>
+      <p class="hint" id="llm-info"></p>
+    </section>
+
+    <nav class="bottom-nav" aria-label="Разделы (мобильная версия)" id="bottom-nav">
+      <button type="button" data-view="chat"><span aria-hidden="true">💬</span>Чат</button>
+      <button type="button" data-view="persona"><span aria-hidden="true">🙂</span>Варя</button>
+      <button type="button" data-view="life"><span aria-hidden="true">✎</span>Жизнь</button>
+      <button type="button" data-view="news"><span aria-hidden="true">📰</span>Новости</button>
+      <button type="button" data-view="memory"><span aria-hidden="true">🧠</span>Память</button>
+      <button type="button" data-view="adapt"><span aria-hidden="true">⚙️</span>Стиль</button>
+    </nav>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="sr-only" id="announcer" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

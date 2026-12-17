@@ -1,0 +1,46 @@
+[
+  {
+    "id": "cat",
+    "name": "Кошка",
+    "genitive": "кошки",
+    "latin": "Felis catus",
+    "emoji": "🐈",
+    "color": "#b5652b",
+    "about": "Одиночный по происхождению хищник, у которого общение с человеком во многом строится на звуках (мяуканье почти не используется между взрослыми кошками) и тонких сигналах морды и хвоста.",
+    "groups": { "sound": "Звук", "tail": "Хвост", "ears": "Уши", "face": "Глаза и морда", "posture": "Поза и движения" },
+    "contexts": ["play", "feeding", "stranger", "other_animal", "vet", "alone", "owner_return", "petting", "rest", "owner_calls"]
+  },
+  {
+    "id": "dog",
+    "name": "Собака",
+    "genitive": "собаки",
+    "latin": "Canis familiaris",
+    "emoji": "🐕",
+    "color": "#7a5a2f",
+    "about": "Социальный вид с богатым репертуаром сигналов хвостом, позой и голосом; многие сигналы исследованы в экспериментах, но их значение сильно зависит от ситуации.",
+    "groups": { "sound": "Звук", "tail": "Хвост", "ears": "Уши", "face": "Глаза и морда", "posture": "Поза и движения" },
+    "contexts": ["play", "feeding", "stranger", "other_animal", "vet", "alone", "owner_return", "petting", "rest", "scolding", "human_attention"]
+  },
+  {
+    "id": "horse",
+    "name": "Лошадь",
+    "genitive": "лошади",
+    "latin": "Equus caballus",
+    "emoji": "🐎",
+    "color": "#5b4636",
+    "about": "Стадное животное-жертва: уши, глаза и мимика сигнализируют о направлении внимания и состоянии; для оценки боли существуют валидированные шкалы гримас.",
+    "groups": { "sound": "Звук", "tail": "Хвост", "ears": "Уши", "face": "Глаза и морда", "posture": "Поза и движения" },
+    "contexts": ["feeding", "stranger", "other_animal", "vet", "alone", "petting", "rest", "scolding"]
+  },
+  {
+    "id": "chicken",
+    "name": "Курица",
+    "genitive": "курицы",
+    "latin": "Gallus gallus domesticus",
+    "emoji": "🐓",
+    "color": "#a23b2a",
+    "about": "Одна из лучше всего изученных систем «референтных» сигналов у птиц: тревожные крики различают воздушную и наземную угрозу, пищевой зов петуха указывает на еду.",
+    "groups": { "sound": "Звук", "tail": "Перья", "face": "Голова и взгляд", "posture": "Поза и движения" },
+    "contexts": ["feeding", "predator", "other_animal", "offspring", "nest", "rest", "stranger"]
+  }
+]

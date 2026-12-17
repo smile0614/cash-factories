@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "createdAt": 1797522009506,
+  "history": [
+    {
+      "id": "a_1lymjwcssr",
+      "role": "assistant",
+      "text": "Добрый вечер! 🍵 Всё ровно, без потрясений. Я Варя — реставратор старых книг из Петербурга. Живу на Петроградке, в доме без лифта, с котом Кориком. Днём спасаю бумагу в мастерской «Переплёт», зимой плаваю в проруби у Петропавловки, а по четвергам проигрываю соседке в шахматы. А ты кто? Расскажи о себе — я запоминаю.",
+      "at": 1797522281163,
+      "kind": "greet",
+      "replyTo": null,
+      "engine": "rules",
+      "meta": {
+        "engine": "rules",
+        "intent": "greet-first",
+        "intents": [],
+        "topic": "life",
+        "initiated": false,
+        "hasQuestion": true,
+        "hasJoke": false,
+        "emojiCount": 1,
+        "sentences": 7,
+        "length": "long",
+        "usedMemories": [],
+        "usedEvents": [],
+        "news": null,
+        "friendsIntroduced": [],
+        "trace": {
+          "traits": [
+            "биография"
+          ],
+          "mood": [
+            "эмоция «спокойна»"
+          ],
+          "memory": [],
+          "story": [],
+          "news": [],
+          "steps": [],
+          "style": {
+            "maxSentences": 7,
+            "verbosity": 0.56,
+            "humor": 0.53,
+            "emoji": 0.44,
+            "questions": 0.53,
+            "initiative": 0.64,
+            "formal": false
+          },
+          "moodSnapshot": {
+            "valence": 0.3,
+            "energy": 0.31,
+            "emotion": "calm",
+            "updatedAt": 1797522281140,
+            "phase": "evening",
+            "hint": null
+          }
+        }
+      },
+      "status": "ok",
+      "feedback": null
+    },
+    {
+      "id": "u_4k2b4ad1k4",
+      "role": "user",
+      "text": "Hi nice to meet you",
+      "at": 1797522292516,
+      "status": "ok",
+      "analysis": {
+        "intents": [],
+        "sentiment": 0,
+        "emotion": null,
+        "topics": [],
+        "factsAdded": [],
+        "factsUpdated": [],
+        "styleChanges": [],
+        "mood": null,
+        "rememberedState": null
+      }
+    },
+    {
+      "id": "a_agh06cd1kg",
+      "role": "assistant",
+      "text": "Вот как. А почему ты так думаешь? Кстати, я готовлюсь к большому зимнему заплыву нашего клуба у Петропавловки. Пока захожу в воду на минуту и выхожу с ощущением, что я — ледокол «Красин».",
+      "at": 1797522292528,
+      "kind": "reply",
+      "replyTo": "u_4k2b4ad1k4",
+      "engine": "rules",
+      "meta": {
+        "engine": "rules",
+        "intent": "smalltalk",
+        "intents": [],
+        "topic": "swim",
+        "initiated": true,
+        "hasQuestion": true,
+        "hasJoke": false,
+        "emojiCount": 0,
+        "sentences": 4,
+        "length": "medium",
+        "usedMemories": [],
+        "usedEvents": [
+          {
+            "id": "ev_jx181ycskb",
+            "title": "Тренировки",
+            "arc": "swim"
+          }
+        ],
+        "news": null,
+        "friendsIntroduced": [],
+        "trace": {
+          "traits": [],
+          "mood": [],
+          "memory": [],
+          "story": [
+            "Подготовка к зимнему заплыву → Тренировки"
+          ],
+          "news": [],
+          "steps": [
+            "инициатива: event (вес 1.60 из 8.05)"
+          ],
+          "style": {
+            "maxSentences": 5,
+            "verbosity": 0.56,
+            "humor": 0.53,
+            "emoji": 0.44,
+            "questions": 0.53,
+            "initiative": 0.64,
+            "formal": false
+          },
+          "moodSnapshot": {
+            "valence": 0.3,
+            "energy": 0.31,
+            "emotion": "calm",
+            "updatedAt": 1797522292516,
+            "phase": "evening",
+            "hint": null
+          }
+        }
+      },
+      "status": "ok",
+      "feedback": null
+    }
+  ],
+  "memory": {
+    "items": []
+  },
+  "mood": {
+    "current": {
+      "valence": 0.3,
+      "energy": 0.31,
+      "emotion": "calm",
+      "updatedAt": 1797522292516,
+      "phase": "evening",
+      "hint": null
+    },
+    "log": [
+      {
+        "id": "mood_z8kqfmcskc",
+        "at": 1797514809506,
+        "cause": {
+          "type": "life",
+          "label": "Лёша назначил концерт",
+          "detail": "вымышленная история: Концерт «Разводного моста» — Концерт назначен",
+          "ref": "ev_us6jjccskb"
+        },
+        "dv": 0.1,
+        "de": 0.1,
+        "before": {
+          "valence": 0.3,
+          "energy": 0.15,
+          "emotion": "calm"
+        },
+        "after": {
+          "valence": 0.4,
+          "energy": 0.25,
+          "emotion": "calm"
+        }
+      },
+      {
+        "id": "mood_ivsya0cskc",
+        "at": 1797514809506,
+        "cause": {
+          "type": "life",
+          "label": "поссорилась с Дашей из-за пропущенного дня рождения",
+          "detail": "вымышленная история: Размолвка с Дашей — Холодок",
+          "ref": "ev_xe1quncskb"
+        },
+        "dv": -0.15,
+        "de": -0.05,
+        "before": {
+          "valence": 0.4,
+          "energy": 0.25,
+          "emotion": "calm"
+        },
+        "after": {
+          "valence": 0.25,
+          "energy": 0.2,
+          "emotion": "calm"
+        }
+      },
+      {
+        "id": "mood_nscvbucskd",
+        "at": 1797514809506,
+        "cause": {
+          "type": "life",
+          "label": "тренировка в проруби",
+          "detail": "вымышленная история: Подготовка к зимнему заплыву — Тренировки",
+          "ref": "ev_jx181ycskb"
+        },
+        "dv": 0.05,
+        "de": 0.15,
+        "before": {
+          "valence": 0.25,
+          "energy": 0.2,
+          "emotion": "calm"
+        },
+        "after": {
+          "valence": 0.3,
+          "energy": 0.35,
+          "emotion": "lively"
+        }
+      }
+    ]
+  },
+  "world": {
+    "offsetMs": 0,
+    "startedAt": 1797514809506,
+    "arcs": {
+      "concert": {
+        "stageIdx": 0,
+        "stageAt": 1797514809506,
+        "done": false,
+        "blocked": null
+      },
+      "quarrel": {
+        "stageIdx": 0,
+        "stageAt": 1797514809506,
+        "done": false,
+        "blocked": null
+      },
+      "swim": {
+        "stageIdx": 0,
+        "stageAt": 1797514809506,
+        "done": false,
+        "blocked": null
+      }
+    },
+    "facts": {
+      "concert.venue": {
+        "value": "«Подвал на Лиговском»",
+        "at": 1797514809506,
+        "ref": "concert/announce",
+        "history": []
+      },
+      "concert.status": {
+        "value": "назначен",
+        "at": 1797514809506,
+        "ref": "concert/announce",
+        "history": []
+      },
+      "dasha.conflict": {
+        "value": "обижена",
+        "at": 1797514809506,
+        "ref": "quarrel/cold",
+        "history": []
+      },
+      "dasha.reason": {
+        "value": "Варя пропустила её день рождения",
+        "at": 1797514809506,
+        "ref": "quarrel/cold",
+        "history": []
+      },
+      "swim.goal": {
+        "value": "зимний заплыв у Петропавловки",
+        "at": 1797514809506,
+        "ref": "swim/training",
+        "history": []
+      },
+      "swim.status": {
+        "value": "тренируется",
+        "at": 1797514809506,
+        "ref": "swim/training",
+        "history": []
+      }
+    },
+    "events": [
+      {
+        "id": "ev_us6jjccskb",
+        "kind": "arc",
+        "at": 1797514809506,
+        "arc": "concert",
+        "arcTitle": "Концерт «Разводного моста»",
+        "stage": "announce",
+        "title": "Концерт назначен",
+        "friend": "lesha",
+        "topic": "life",
+        "tell": "Лёша наконец назначил концерт своего «Разводного моста» — в «Подвале на Лиговском». Он третий день репетирует так, что соседи стучат по батарее в такт. А я обещала прийти с плакатом.",
+        "summary": "Группа Лёши назначила концерт в клубе «Подвал на Лиговском».",
+        "mood": {
+          "dv": 0.1,
+          "de": 0.1,
+          "reason": "Лёша назначил концерт"
+        },
+        "changes": [],
+        "told": false,
+        "fictional": true,
+        "stageIndex": 0,
+        "stageCount": 5
+      },
+      {
+        "id": "ev_xe1quncskb",
+        "kind": "arc",
+        "at": 1797514809506,
+        "arc": "quarrel",
+        "arcTitle": "Размолвка с Дашей",
+        "stage": "cold",
+        "title": "Холодок",
+        "friend": "dasha",
+        "topic": "life",
+        "tell": "С Дашей у нас сейчас холодно. Я пропустила её день рождения — сидела над срочным заказом до ночи и даже не позвонила. Она ответила «ок» с точкой. Ты же понимаешь, что значит «ок» с точкой.",
+        "summary": "Даша обиделась: Варя пропустила её день рождения из-за срочного заказа.",
+        "mood": {
+          "dv": -0.15,
+          "de": -0.05,
+          "reason": "поссорилась с Дашей из-за пропущенного дня рождения"
+        },
+        "changes": [],
+        "told": false,
+        "fictional": true,
+        "stageIndex": 0,
+        "stageCount": 4
+      },
+      {
+        "id": "ev_jx181ycskb",
+        "kind": "arc",
+        "at": 1797514809506,
+        "arc": "swim",
+        "arcTitle": "Подготовка к зимнему заплыву",
+        "stage": "training",
+        "title": "Тренировки",
+        "friend": null,
+        "topic": "swim",
+        "tell": "Я готовлюсь к большому зимнему заплыву нашего клуба у Петропавловки. Пока захожу в воду на минуту и выхожу с ощущением, что я — ледокол «Красин».",
+        "summary": "Варя тренируется к зимнему заплыву клуба у Петропавловской крепости.",
+        "mood": {
+          "dv": 0.05,
+          "de": 0.15,
+          "reason": "тренировка в проруби"
+        },
+        "changes": [],
+        "told": true,
+        "fictional": true,
+        "stageIndex": 0,
+        "stageCount": 5,
+        "toldAt": 1797522292527
+      }
+    ],
+    "smallDone": [],
+    "lastSmallAt": 1797514809506,
+    "consistency": [],
+    "lastAdvanceAt": 1797522292516
+  },
+  "adaptation": {
+    "params": {
+      "verbosity": 0.5,
+      "humor": 0.5,
+      "initiative": 0.55,
+      "questions": 0.5,
+      "emoji": 0.35,
+      "formality": 0
+    },
+    "topics": {
+      "life": 1,
+      "work": 1,
+      "books": 1,
+      "city": 1,
+      "swim": 1,
+      "cat": 1,
+      "news": 1,
+      "user": 1
+    },
+    "log": [],
+    "signals": {
+      "feedbackUp": 0,
+      "feedbackDown": 0,
+      "commands": 0,
+      "implicit": 0,
+      "userMessages": 1,
+      "avgLen": 19
+    },
+    "recentLens": [
+      19
+    ]
+  },
+  "newsDiscussed": [],
+  "newsMentioned": [],
+  "recent": [
+    "hello#0",
+    "emo-calm#1",
+    "humor-life#2",
+    "fb#3",
+    "fbq#1",
+    "ev-lead#0"
+  ],
+  "opinionCounts": {},
+  "lastUserAt": 1797522292516,
+  "lastInteractionAt": 1797522292528,
+  "debug": {
+    "failNext": false
+  },
+  "llmStatus": null,
+  "lastEmotionSaid": {
+    "emotion": "calm",
+    "at": 0
+  },
+  "asked": {}
+}

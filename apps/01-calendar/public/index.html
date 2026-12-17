@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Мой день — календарь, привычки и новости</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2410c'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23fff8ef'%3EД%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#news">Перейти к новостям</a>
+
+  <header class="masthead">
+    <div class="masthead__bar">
+      <a class="masthead__back" href="/">← Все прототипы</a>
+      <span id="edition" class="masthead__edition"></span>
+    </div>
+    <div class="masthead__main">
+      <div>
+        <h1 class="masthead__title">Мой день</h1>
+        <p class="masthead__sub"><span id="greet">Здравствуйте!</span> Личный календарь, привычки и новости — на одной странице.</p>
+      </div>
+      <div class="masthead__stats" id="headStats"></div>
+    </div>
+    <nav class="rubrics" aria-label="Разделы страницы">
+      <a href="#profile">Профиль</a><a href="#calendar">Календарь</a><a href="#habits">Привычки</a><a href="#fun">Развлечения</a><a href="#news">Новости</a><a href="#adapt">Адаптация</a>
+    </nav>
+  </header>
+
+  <main class="board">
+    <!-- ПРОФИЛЬ -->
+    <section class="tile tile--profile" id="profile" aria-labelledby="profile-h">
+      <header class="tile__head">
+        <p class="kicker">Профиль</p>
+        <h2 class="tile__title" id="profile-h">Обо мне</h2>
+      </header>
+      <div id="profileSummary" class="psum"></div>
+      <form id="profileForm" class="form" novalidate>
+        <div class="form__row">
+          <div class="field">
+            <label for="pf-name">Имя <span class="opt">необязательно</span></label>
+            <input id="pf-name" name="name" maxlength="60" autocomplete="given-name" placeholder="Как к вам обращаться">
+          </div>
+          <div class="field">
+            <label for="pf-birth">Дата рождения</label>
+            <input id="pf-birth" name="birthDate" type="date" min="1900-01-01" aria-describedby="pf-birth-err pf-birth-hint">
+            <p class="hint" id="pf-birth-hint">С 1900 года и не позже сегодняшнего дня</p>
+            <p class="err" id="pf-birth-err" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="field">
+          <label for="pf-city">Город <span class="opt">новости с упоминанием города поднимутся выше</span></label>
+          <input id="pf-city" name="city" maxlength="60" autocomplete="address-level2" placeholder="Например, Казань">
+        </div>
+        <fieldset class="field">
+          <legend>Интересы <span class="opt">подборка пересчитывается сразу</span></legend>
+          <div class="chips" id="pf-interests"></div>
+        </fieldset>
+        <div class="field">
+          <label for="pf-kw">Свои ключевые слова</label>
+          <div class="inline">
+            <input id="pf-kw" maxlength="30" placeholder="Например, шахматы или SpaceX" aria-describedby="pf-kw-err">
+            <button type="button" id="pf-kw-add" class="btn">Добавить</button>
+          </div>
+          <p class="err" id="pf-kw-err" aria-live="polite"></p>
+          <ul class="chips" id="pf-kw-list" aria-label="Ключевые слова"></ul>
+        </div>
+        <div class="form__foot">
+          <button type="submit" class="btn btn--primary">Сохранить профиль</button>
+          <span id="pf-status" class="status" role="status"></span>
+        </div>
+      </form>
+    </section>
+
+    <!-- КАЛЕНДАРЬ -->
+    <section class="tile tile--calendar" id="calendar" aria-labelledby="cal-title">
+      <header class="tile__head">
+        <p class="kicker">Календарь</p>
+        <div class="cal-nav">
+          <button type="button" class="icon-btn" id="cal-prev" aria-label="Предыдущий месяц">‹</button>
+          <h2 class="tile__title cal-title" id="cal-title" aria-live="polite"></h2>
+          <button type="button" class="icon-btn" id="cal-next" aria-label="Следующий месяц">›</button>
+          <button type="button" class="btn btn--ghost btn--sm" id="cal-today">Сегодня</button>
+        </div>
+      </header>
+      <div class="cal-grid" id="cal-grid" role="group" aria-label="Дни месяца. Стрелки — перемещение по дням, PageUp/PageDown — по месяцам"></div>
+      <div class="cal-day" id="cal-day" aria-live="polite"></div>
+      <p class="legend"><span class="lg lg--bar"></span> доля выполненных привычек <span class="lg">✦</span> вытянута карта <span class="lg">🎂</span> день рождения</p>
+    </section>
+
+    <!-- ПРИВЫЧКИ -->
+    <section class="tile tile--habits" id="habits" aria-labelledby="habits-h">
+      <header class="tile__head">
+        <p class="kicker">Привычки</p>
+        <h2 class="tile__title" id="habits-h">Отметки: <span id="hb-day"></span></h2>
+      </header>
+      <div id="hb-progress"></div>
+      <ul id="hb-list" class="habits"></ul>
+      <form id="hb-form" class="habit-add" novalidate>
+        <label for="hb-name" class="sr-only">Название новой привычки</label>
+        <select id="hb-emoji" aria-label="Значок привычки"></select>
+        <input id="hb-name" maxlength="40" placeholder="Новая привычка, например «Прогулка»" aria-describedby="hb-err">
+        <button type="submit" class="btn btn--primary">Добавить</button>
+        <p class="err" id="hb-err" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- РАЗВЛЕЧЕНИЯ -->
+    <section class="tile tile--fun" id="fun" aria-labelledby="fun-h">
+      <header class="tile__head">
+        <p class="kicker">Развлечение · не прогноз</p>
+        <h2 class="tile__title" id="fun-h">Знаки дня <span class="fun-day" id="fun-day"></span></h2>
+      </header>
+      <p class="disclaimer">Установка, гороскоп, Таро и кубик — игра для настроения. Тексты собраны из шаблонов, это не предсказание и не совет.</p>
+      <article class="fcard fcard--aff" aria-labelledby="aff-h">
+        <h3 id="aff-h">Установка дня</h3>
+        <p id="aff-text" class="aff"></p>
+      </article>
+      <article class="fcard" aria-labelledby="horo-h">
+        <div class="fcard__head">
+          <h3 id="horo-h">Гороскоп</h3>
+          <label class="sr-only" for="horo-sign">Знак зодиака</label>
+          <select id="horo-sign" class="select-sm"></select>
+        </div>
+        <div id="horo-body"></div>
+      </article>
+      <div class="fun-split">
+        <article class="fcard" aria-labelledby="tarot-h">
+          <h3 id="tarot-h">Карта Таро</h3>
+          <div id="tarot"></div>
+        </article>
+        <article class="fcard" aria-labelledby="dice-h">
+          <h3 id="dice-h">Кубик</h3>
+          <div id="dice"></div>
+        </article>
+      </div>
+      <details class="rules">
+        <summary>Правила повторного получения</summary>
+        <ul>
+          <li><b>Гороскоп и установка</b> зависят только от даты и знака: открыв их повторно, вы увидите тот же текст.</li>
+          <li><b>Карта Таро</b> — одна на день. Она появляется только после нажатия «Вытянуть» и закрепляется за выбранной датой. Можно перетянуть не больше двух раз; прежние карты остаются в истории дня.</li>
+          <li><b>Кубик</b> можно бросать сколько угодно. Каждый бросок попадает в историю (последние 30), выбранный день сохраняется вместе с броском.</li>
+        </ul>
+      </details>
+    </section>
+
+    <!-- НОВОСТИ -->
+    <section class="tile tile--news" id="news" aria-labelledby="news-h">
+      <header class="tile__head news-head">
+        <div>
+          <p class="kicker">Новости · реальные RSS-ленты</p>
+          <h2 class="tile__title" id="news-h" tabindex="-1">Подборка для вас</h2>
+        </div>
+        <div class="news-tools">
+          <span id="news-meta" class="meta"></span>
+          <button type="button" id="news-refresh" class="btn btn--ghost btn--sm">Обновить</button>
+        </div>
+      </header>
+      <div id="news-why" class="news-why"></div>
+      <div class="seg" id="news-tabs" role="group" aria-label="Режим списка"></div>
+      <div class="chips chips--scroll" id="news-topics" role="group" aria-label="Фильтр по теме"></div>
+      <div id="news-sources"></div>
+      <div id="news-list" class="stories" aria-live="polite"></div>
+      <div class="news-more"><button type="button" id="news-more" class="btn" hidden>Показать ещё</button></div>
+    </section>
+
+    <!-- АДАПТАЦИЯ -->
+    <section class="tile tile--adapt" id="adapt" aria-labelledby="adapt-h">
+      <header class="tile__head">
+        <p class="kicker">Адаптация</p>
+        <h2 class="tile__title" id="adapt-h">Как подборка учится</h2>
+      </header>
+      <div id="adapt-body"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Профиль, привычки, отметки, карты, броски и параметры адаптации хранятся только в этом браузере (localStorage, ключ <code id="storageKey"></code>). Новости сервер берёт из открытых RSS-лент и кэширует на 10 минут.</p>
+    <div class="footer__btns">
+      <button type="button" class="btn btn--ghost btn--sm" id="export">Скачать мои данные (JSON)</button>
+      <button type="button" class="btn btn--ghost btn--sm btn--danger-text" id="wipe">Стереть все данные</button>
+    </div>
+    <div id="wipeConfirm" hidden></div>
+  </footer>
+
+  <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+[
+  { "id": "bbc-ru", "name": "BBC Русская служба", "url": "https://feeds.bbci.co.uk/russian/rss.xml", "homepage": "https://www.bbc.com/russian", "topic": "world", "lang": "ru" },
+  { "id": "tass", "name": "ТАСС", "url": "https://tass.ru/rss/v2.xml", "homepage": "https://tass.ru", "topic": "society", "lang": "ru" },
+  { "id": "meduza", "name": "Meduza", "url": "https://meduza.io/rss/all", "homepage": "https://meduza.io", "topic": "society", "lang": "ru" },
+  { "id": "interfax", "name": "Интерфакс", "url": "https://www.interfax.ru/rss", "homepage": "https://www.interfax.ru", "topic": "politics", "lang": "ru" },
+  { "id": "rbc", "name": "РБК", "url": "https://rssexport.rbc.ru/rbcnews/news/30/full.rss", "homepage": "https://www.rbc.ru", "topic": "economy", "lang": "ru" },
+  { "id": "vedomosti", "name": "Ведомости", "url": "https://www.vedomosti.ru/rss/news", "homepage": "https://www.vedomosti.ru", "topic": "business", "lang": "ru" },
+  { "id": "habr", "name": "Хабр", "url": "https://habr.com/ru/rss/news/?fl=ru", "homepage": "https://habr.com/ru/news/", "topic": "tech", "lang": "ru" },
+  { "id": "3dnews", "name": "3DNews", "url": "https://3dnews.ru/news/rss/", "homepage": "https://3dnews.ru", "topic": "tech", "lang": "ru" },
+  { "id": "nplus1", "name": "N+1", "url": "https://nplus1.ru/rss", "homepage": "https://nplus1.ru", "topic": "science", "lang": "ru" },
+  { "id": "naked-science", "name": "Naked Science", "url": "https://naked-science.ru/feed", "homepage": "https://naked-science.ru", "topic": "science", "lang": "ru" },
+  { "id": "elementy", "name": "Элементы", "url": "https://elementy.ru/rss/news", "homepage": "https://elementy.ru", "topic": "science", "lang": "ru" },
+  { "id": "championat", "name": "Чемпионат", "url": "https://www.championat.com/rss/news/", "homepage": "https://www.championat.com", "topic": "sport", "lang": "ru" },
+  { "id": "stopgame", "name": "StopGame", "url": "https://rss.stopgame.ru/rss_news.xml", "homepage": "https://stopgame.ru", "topic": "games", "lang": "ru" },
+  { "id": "kinonews", "name": "KinoNews", "url": "https://www.kinonews.ru/rss/", "homepage": "https://www.kinonews.ru", "topic": "cinema", "lang": "ru" },
+  { "id": "filmru", "name": "Film.ru", "url": "https://www.film.ru/rss.xml", "homepage": "https://www.film.ru", "topic": "cinema", "lang": "ru" },
+  { "id": "intermedia", "name": "InterMedia", "url": "https://www.intermedia.ru/rss", "homepage": "https://www.intermedia.ru", "topic": "music", "lang": "ru" },
+  { "id": "colta", "name": "Colta", "url": "https://www.colta.ru/feed", "homepage": "https://www.colta.ru", "topic": "culture", "lang": "ru" },
+  { "id": "kolesa", "name": "Колёса.ру", "url": "https://www.kolesa.ru/export/rss.xml", "homepage": "https://www.kolesa.ru", "topic": "auto", "lang": "ru" },
+  { "id": "bbc-health", "name": "BBC Health", "url": "https://feeds.bbci.co.uk/news/health/rss.xml", "homepage": "https://www.bbc.com/news/health", "topic": "health", "lang": "en" }
+]

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Игровой зал — Фабрика опросников</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="play.css">
+</head>
+<body>
+  <a class="skip" href="#stage">К игре</a>
+  <div class="lights" aria-hidden="true"></div>
+  <header class="marquee">
+    <a class="logo" href="#/" aria-label="Игровой зал — список опросников">
+      <span class="logo-bulb" aria-hidden="true">?</span>
+      <span><b>Игровой зал</b><small>Фабрика опросников</small></span>
+    </a>
+    <div class="hud" id="hud" aria-live="polite"></div>
+    <a class="to-editor" href="index.html">Редакторская</a>
+  </header>
+  <main id="stage" tabindex="-1"></main>
+  <script type="module" src="play.js"></script>
+</body>
+</html>
